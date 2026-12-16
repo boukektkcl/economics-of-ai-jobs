@@ -1,8 +1,46 @@
 {
- "updated": "2026-12-16T01:22:04Z",
+ "updated": "2026-12-16T16:06:35Z",
  "new_days": 7,
  "max_years": 3,
  "jobs": [
+  {
+   "id": "aisafety-com-jobs-board:recMiixRu9HG0EX9w",
+   "title": "Red-Team Researcher",
+   "employer": "R40 Research",
+   "group": "thinktank",
+   "via": "AISafety.com jobs board",
+   "where": "London",
+   "location": "London, UK",
+   "url": "https://r40.org/careers/red-team-researcher/",
+   "posted": "2026-12-16",
+   "closes": "2027-01-04",
+   "salary": "£130,000 – £270,000; $170,000 – $350,000",
+   "kind": "Job",
+   "level": "Experience not stated",
+   "focus": "AI role",
+   "summary": "Develop and automate red-teaming attacks to break through defenses of frontier models, with initial focus on reasoning extraction attacks.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "aisafety-com-jobs-board:recQpUBgQf003e70s",
+   "title": "Policy Analyst and Advisor, Security Futures Lab",
+   "employer": "Oxford University, Oxford Martin School",
+   "group": "academia",
+   "via": "AISafety.com jobs board",
+   "where": "UK",
+   "location": "Oxford, UK",
+   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190346",
+   "posted": "2026-12-16",
+   "closes": null,
+   "salary": "£40,178 – £48,700",
+   "kind": "Job",
+   "level": "1 to 4 years' experience",
+   "focus": "AI role",
+   "summary": "Provide policy analysis and advice on digital, AI and algorithmic security across different development contexts.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "aisafety-com-jobs-board:recRd0SfC2ytkpFZ3",
    "title": "Research Associate and Programme Manager, Technology, Computation and Superintelligence",
@@ -152,6 +190,25 @@
    "level": "2+ years' experience",
    "focus": "AI-related",
    "summary": "You'd join our Grants Management and Compliance team https://www.longview.org/about/#team/ and would initially work across both grants and gifts. Over time, you'd likely specialize in either grants or gifts.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "aisafety-com-jobs-board:recnoifr3N9P7Vs5n",
+   "title": "Researcher, Technical AI Governance",
+   "employer": "Le Centre pour la Sécurité de l'IA",
+   "group": "thinktank",
+   "via": "AISafety.com jobs board",
+   "where": "Remote",
+   "location": "Remote (Europe)",
+   "url": "https://cesia.org/en/careers/technical-ai-governance-researcher/",
+   "posted": "2026-11-16",
+   "closes": "2027-01-03",
+   "salary": "€65,000 – €80,000",
+   "kind": "Job",
+   "level": "1 to 4 years' experience",
+   "focus": "AI role",
+   "summary": "Measure what AI developers and governments do about AI risk, using public data and methods that others can check.",
    "checked": "2026-12-16",
    "first_seen": "2026-12-16"
   },
@@ -365,25 +422,6 @@
    "first_seen": "2026-11-15"
   },
   {
-   "id": "charles-river-associates:8186451",
-   "title": "[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027",
-   "employer": "Charles River Associates",
-   "group": "industry",
-   "via": "",
-   "where": "London",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451",
-   "posted": "2026-10-05",
-   "closes": null,
-   "salary": "",
-   "kind": "Internship",
-   "level": "Entry level",
-   "focus": "Economics",
-   "summary": "Our Summer Analyst/Associate Internship program mirrors the analyst experience to give you an understanding of our business and experience project work at Charles River Associates.",
-   "checked": "2026-12-16",
-   "first_seen": "2026-11-15"
-  },
-  {
    "id": "compass-lexecon:Intern---Energy-Practice---London_JR261417",
    "title": "Intern | Energy Practice | London",
    "employer": "Compass Lexecon",
@@ -561,7 +599,7 @@
    "group": "academia",
    "ok": true,
    "careers": "https://www.jobs.cam.ac.uk/",
-   "listed": 165,
+   "listed": 178,
    "kept": 0
   },
   {
@@ -569,8 +607,8 @@
    "group": "boards",
    "ok": true,
    "careers": "https://www.aisafety.com/jobs",
-   "listed": 156,
-   "kept": 1
+   "listed": 166,
+   "kept": 4
   },
   {
    "name": "AI Security Institute",
@@ -593,15 +631,15 @@
    "group": "government",
    "ok": true,
    "careers": "https://www.bankofengland.co.uk/careers",
-   "listed": 26,
+   "listed": 29,
    "kept": 3
   },
   {
    "name": "Financial Conduct Authority",
    "group": "government",
-   "ok": false,
+   "ok": true,
    "careers": "https://fca.wd3.myworkdayjobs.com/FCA_Careers",
-   "listed": 0,
+   "listed": 9,
    "kept": 0
   },
   {
@@ -633,7 +671,7 @@
    "group": "government",
    "ok": true,
    "careers": "https://www.ukri.org/about-us/work-for-us/",
-   "listed": 18,
+   "listed": 24,
    "kept": 0
   },
   {
@@ -649,15 +687,15 @@
    "group": "industry",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/charlesriverassociates",
-   "listed": 92,
-   "kept": 3
+   "listed": 91,
+   "kept": 2
   },
   {
    "name": "Compass Lexecon",
    "group": "industry",
    "ok": true,
    "careers": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers",
-   "listed": 22,
+   "listed": 21,
    "kept": 5
   },
   {
@@ -665,7 +703,7 @@
    "group": "industry",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/deliveroo",
-   "listed": 187,
+   "listed": 188,
    "kept": 1
   },
   {
@@ -681,7 +719,7 @@
    "group": "industry",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/monzo",
-   "listed": 60,
+   "listed": 63,
    "kept": 0
   },
   {
@@ -721,7 +759,7 @@
    "group": "industry",
    "ok": true,
    "careers": "https://wise.jobs/",
-   "listed": 120,
+   "listed": 113,
    "kept": 0
   },
   {
@@ -729,7 +767,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://www.anthropic.com/careers",
-   "listed": 721,
+   "listed": 713,
    "kept": 2
   },
   {
@@ -753,7 +791,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/faculty",
-   "listed": 98,
+   "listed": 103,
    "kept": 0
   },
   {
@@ -769,7 +807,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://deepmind.google/careers/",
-   "listed": 27,
+   "listed": 31,
    "kept": 1
   },
   {
@@ -777,7 +815,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/harvey",
-   "listed": 342,
+   "listed": 339,
    "kept": 0
   },
   {
@@ -801,7 +839,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://openai.com/careers",
-   "listed": 902,
+   "listed": 907,
    "kept": 0
   },
   {
@@ -809,7 +847,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/perplexity",
-   "listed": 146,
+   "listed": 145,
    "kept": 0
   },
   {
@@ -817,7 +855,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://poly.ai/careers",
-   "listed": 11,
+   "listed": 7,
    "kept": 0
   },
   {
@@ -857,7 +895,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/wayve",
-   "listed": 141,
+   "listed": 138,
    "kept": 0
   },
   {
@@ -929,7 +967,7 @@
    "group": "thinktank",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/far.ai",
-   "listed": 21,
+   "listed": 20,
    "kept": 1
   },
   {
@@ -985,7 +1023,7 @@
    "group": "thinktank",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/nesta",
-   "listed": 2,
+   "listed": 3,
    "kept": 0
   },
   {
