@@ -1,8 +1,65 @@
 {
- "updated": "2026-12-14T22:55:52Z",
+ "updated": "2026-12-16T01:22:04Z",
  "new_days": 7,
  "max_years": 3,
  "jobs": [
+  {
+   "id": "aisafety-com-jobs-board:recRd0SfC2ytkpFZ3",
+   "title": "Research Associate and Programme Manager, Technology, Computation and Superintelligence",
+   "employer": "Oxford University, Department of Physics",
+   "group": "academia",
+   "via": "AISafety.com jobs board",
+   "where": "UK",
+   "location": "Oxford, UK",
+   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190050",
+   "posted": "2026-12-15",
+   "closes": null,
+   "salary": "£50,067 – £59,396",
+   "kind": "Job",
+   "level": "1 to 4 years' experience",
+   "focus": "AI role",
+   "summary": "Pursue original research on the trajectory and implications of advanced AI within an interdisciplinary Oxford programme.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "bank-of-england:3064",
+   "title": "Analyst, Resolution Directorate",
+   "employer": "Bank of England",
+   "group": "government",
+   "via": "",
+   "where": "UK",
+   "location": "Leeds, United Kingdom",
+   "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3064",
+   "posted": "2026-12-15",
+   "closes": "2027-01-10",
+   "salary": "£38,640 - £43,470",
+   "kind": "Job",
+   "level": "Experience not stated",
+   "focus": "Economics",
+   "summary": "Analyst, Resolution Directorate Location: Leeds The Resolution Directorate (RD) The Resolution Directorate (RD) is responsible for exercising the Bank of England’s functions as UK resolution authority to prepare for and, if needed, manage bank failure.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "bank-of-england:3088",
+   "title": "Data Scientist in Reporting, Disclosure and Data Strategy - Prudential Policy",
+   "employer": "Bank of England",
+   "group": "government",
+   "via": "",
+   "where": "UK",
+   "location": "Leeds, United Kingdom",
+   "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3088",
+   "posted": "2026-12-15",
+   "closes": "2027-01-10",
+   "salary": "£51,360 - £57,700",
+   "kind": "Job",
+   "level": "Experience not stated",
+   "focus": "AI-related",
+   "summary": "LEEDS BASED An exciting opportunity has arisen in Prudential Policy Directorate (PPD) for a Data Scientist (Scale F) to lead on advanced analytics across the Directorate, and to help develop and embed a range of analytical tools, including AI tools, for…",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "ofcom:Economics-Intern_JR2627",
    "title": "Economics Intern",
@@ -23,25 +80,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "financial-conduct-authority:Product-Analyst_JR0022801-2",
-   "title": "Product Analyst",
-   "employer": "Financial Conduct Authority",
-   "group": "government",
-   "via": "",
-   "where": "London",
-   "location": "London",
-   "url": "https://fca.wd3.myworkdayjobs.com/en-US/FCA_Careers/job/London/Product-Analyst_JR0022801-2",
-   "posted": "2026-12-08",
-   "closes": "2026-12-15",
-   "salary": "£53,200 to £68,000",
-   "kind": "Job",
-   "level": "Experience not stated",
-   "focus": "Economics",
-   "summary": "Job Title: Product Analyst Division: Data, Technology and Innovation Department : EUC (End User Compute) Salary: National (Edinburgh and Leeds) ranging from £53,200 to £68,000 and London from £59,200 to £75,000 per annum (salary offered will be based on…",
-   "checked": "2026-12-14",
-   "first_seen": "2026-12-09"
-  },
-  {
    "id": "oxford-economics:631272",
    "title": "Junior Analyst, APAC Healthcare Strategic Insights (Internship)",
    "employer": "Oxford Economics",
@@ -57,7 +95,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "FrontierView, a subsidiary of Oxford Economics, is seeking a Junior Analyst Intern to join our APAC Healthcare Strategic Insights team for a six-month internship.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-12-04"
   },
   {
@@ -76,7 +114,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "The Assistant Technology Change Delivery Analyst supports the effective delivery of User Acceptance Testing (UAT) across change initiatives within Banking Operations Strategy and Change (BOSCH).",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-12-04"
   },
   {
@@ -95,27 +133,27 @@
    "level": "Experience not stated",
    "focus": "AI role",
    "summary": "You will personally break the most heavily defended frontier AI models, find universal jailbreaks, build the tools that scale these jailbreaks, and write reports with credible mitigations that frontier developers and AI Safety Institutes can act on.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-12-03"
   },
   {
-   "id": "aisafety-com-jobs-board:recnoifr3N9P7Vs5n",
-   "title": "Researcher, Technical AI Governance",
-   "employer": "Le Centre pour la Sécurité de l'IA",
+   "id": "longview-philanthropy:dc767acc-b3aa-49ea-98cf-ead7e9da8937",
+   "title": "Grants/Gifts Associate",
+   "employer": "Longview Philanthropy",
    "group": "thinktank",
-   "via": "AISafety.com jobs board",
-   "where": "Remote",
-   "location": "Remote (Europe)",
-   "url": "https://cesia.org/en/careers/technical-ai-governance-researcher/",
-   "posted": "2026-11-16",
-   "closes": "2026-12-15",
-   "salary": "€65,000 – €80,000",
+   "via": "",
+   "where": "London",
+   "location": "London (+3 other)",
+   "url": "https://jobs.ashbyhq.com/longview/dc767acc-b3aa-49ea-98cf-ead7e9da8937",
+   "posted": "2026-11-30",
+   "closes": "2027-01-03",
+   "salary": "£82,500 to £102,300",
    "kind": "Job",
-   "level": "1 to 4 years' experience",
-   "focus": "AI role",
-   "summary": "Measure what AI developers and governments do about AI risk, using public data and methods that others can check.",
-   "checked": "2026-12-14",
-   "first_seen": "2026-11-17"
+   "level": "2+ years' experience",
+   "focus": "AI-related",
+   "summary": "You'd join our Grants Management and Compliance team https://www.longview.org/about/#team/ and would initially work across both grants and gifts. Over time, you'd likely specialize in either grants or gifts.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "ofcom:Information---Regulatory-Operations-Apprentice_JR2586",
@@ -171,7 +209,7 @@
    "level": "3+ years' experience",
    "focus": "AI role",
    "summary": "corporate_fare DeepMind place London, UK DeepMind | London, UK Minimum qualifications PhD or equivalent advanced experience in a relevant technical, quantitative, or social-scientific field or equivalent practical research experience.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -190,7 +228,7 @@
    "level": "Experience not stated",
    "focus": "AI role",
    "summary": "No application deadline Apply The project specs What the three months look like How we'll support you Who we're looking for What it's like working at Forethought Compensation and structure Application process .footnotes]:hidden [&_.katex]:inline-flex…",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -228,7 +266,7 @@
    "level": "Experience not stated",
    "focus": "AI role",
    "summary": "You make sure each fellowship cohort runs smoothly, from acceptance to the last day, so that fellows and Research Managers can focus on research. - Salary: £68,250–£95,500 per year. We may be able to pay more for exceptional candidates.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -247,7 +285,7 @@
    "level": "Experience not stated",
    "focus": "Economics",
    "summary": "to work with top law firms, corporations, government bodies and academics A very steep learning curve, coupled with a supportive and collaborative team The opportunity to take on a lot of responsibility and contribute very early on When drafting your…",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -266,7 +304,7 @@
    "level": "Experience not stated",
    "focus": "Economics",
    "summary": "We pride ourselves on providing Analysts with an opportunity to make a significant impact from day one. As an Analyst you will become an integral part of the team with the crucial role of helping clients understand how competition works in their industry.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -285,7 +323,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "We pride ourselves on providing Interns with an opportunity to make a significant impact from day one. As an Intern you will gain extensive hands-on experience of working at an economic consultancy.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -304,7 +342,7 @@
    "level": "Experience not stated",
    "focus": "Economics",
    "summary": "We are looking to hire Research Analysts who will have an opportunity to make a significant impact from day one. As a Research Analyst, you will become an integral part of a project team tasked with advising on the competitive impact of a merger or conduct.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -342,7 +380,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "Our Summer Analyst/Associate Internship program mirrors the analyst experience to give you an understanding of our business and experience project work at Charles River Associates.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -361,8 +399,27 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "We are looking for an Intern to join our London team - start date flexible between now and Spring 2027 for a period of up to 6 months. Interns typically join during or shortly after completing their Master’s degree.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
+  },
+  {
+   "id": "deliveroo:8206375",
+   "title": "Strategy & Operations Associate Manager, Integrity - Emerging Fraud & Abuse",
+   "employer": "Deliveroo",
+   "group": "industry",
+   "via": "",
+   "where": "London",
+   "location": "London, England",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206375",
+   "posted": "2026-09-18",
+   "closes": null,
+   "salary": "",
+   "kind": "Job",
+   "level": "Experience not stated",
+   "focus": "AI-related",
+   "summary": "Hybrid (3 days per week in the London office required) Individual contributor role Fraud is constantly evolving. As our business grows, so do the ways bad actors seek to exploit our products, promotions, and operations.",
+   "checked": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "charles-river-associates:8186465",
@@ -380,7 +437,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "The Analyst position is the entry-level position for applicants with an undergraduate qualification in economics. Analysts work closely with senior consultants, scholars and industry experts on project teams, and will have the opportunity to immediately work…",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -399,7 +456,7 @@
    "level": "Experience not stated",
    "focus": "Economics",
    "summary": "The Consulting Associate position is the entry-level position for applicants with a postgraduate qualification in economics. Consulting Associates work closely with senior consultants, scholars and industry experts on project teams, and will have the…",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -418,7 +475,7 @@
    "level": "Experience not stated",
    "focus": "AI role",
    "summary": "To maintain and improve these activities, FLF needs situational awareness, insight, and generative vision: this is where researchers come in.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -437,7 +494,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "Placement positions are available in the following areas of the business: Macro Forecasting & Analysis (London) Using the Oxford Economics Global Economic Model, the Macro Forecasting & Analysis team produces forecasts for GDP, inflation, interest rates and…",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -456,7 +513,7 @@
    "level": "Entry level",
    "focus": "Economics",
    "summary": "As a Assistant Economist, you will be working closely with experienced economists and will be expected to take responsibility for your work from an early stage.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-30"
   },
   {
@@ -475,7 +532,7 @@
    "level": "Experience not stated",
    "focus": "AI role",
    "summary": "As a Regional Research Economist at Anthropic, you will work to collaborate with governments, academia, industry, and civil society in your region to measure and understand AI's effects on the economy and explore research-driven policy interventions.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   },
   {
@@ -494,7 +551,7 @@
    "level": "Experience not stated",
    "focus": "AI role",
    "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "first_seen": "2026-11-15"
   }
  ],
@@ -504,7 +561,7 @@
    "group": "academia",
    "ok": true,
    "careers": "https://www.jobs.cam.ac.uk/",
-   "listed": 159,
+   "listed": 165,
    "kept": 0
   },
   {
@@ -512,7 +569,7 @@
    "group": "boards",
    "ok": true,
    "careers": "https://www.aisafety.com/jobs",
-   "listed": 160,
+   "listed": 156,
    "kept": 1
   },
   {
@@ -536,8 +593,8 @@
    "group": "government",
    "ok": true,
    "careers": "https://www.bankofengland.co.uk/careers",
-   "listed": 24,
-   "kept": 1
+   "listed": 26,
+   "kept": 3
   },
   {
    "name": "Financial Conduct Authority",
@@ -545,7 +602,7 @@
    "ok": false,
    "careers": "https://fca.wd3.myworkdayjobs.com/FCA_Careers",
    "listed": 0,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Incubator for AI (i.AI)",
@@ -558,9 +615,9 @@
   {
    "name": "Information Commissioner's Office",
    "group": "government",
-   "ok": true,
+   "ok": false,
    "careers": "https://ico.org.uk/about-the-ico/jobs/vacancies/",
-   "listed": 4,
+   "listed": 0,
    "kept": 0
   },
   {
@@ -576,7 +633,7 @@
    "group": "government",
    "ok": true,
    "careers": "https://www.ukri.org/about-us/work-for-us/",
-   "listed": 17,
+   "listed": 18,
    "kept": 0
   },
   {
@@ -608,8 +665,8 @@
    "group": "industry",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/deliveroo",
-   "listed": 183,
-   "kept": 0
+   "listed": 187,
+   "kept": 1
   },
   {
    "name": "Frontier Economics",
@@ -624,15 +681,15 @@
    "group": "industry",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/monzo",
-   "listed": 61,
+   "listed": 60,
    "kept": 0
   },
   {
    "name": "NERA",
    "group": "industry",
-   "ok": true,
+   "ok": false,
    "careers": "https://www.nera.com/careers.html",
-   "listed": 46,
+   "listed": 0,
    "kept": 2
   },
   {
@@ -664,7 +721,7 @@
    "group": "industry",
    "ok": true,
    "careers": "https://wise.jobs/",
-   "listed": 128,
+   "listed": 120,
    "kept": 0
   },
   {
@@ -672,7 +729,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://www.anthropic.com/careers",
-   "listed": 716,
+   "listed": 721,
    "kept": 2
   },
   {
@@ -680,7 +737,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/cohere",
-   "listed": 114,
+   "listed": 125,
    "kept": 0
   },
   {
@@ -688,7 +745,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/elevenlabs",
-   "listed": 87,
+   "listed": 92,
    "kept": 0
   },
   {
@@ -696,7 +753,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/faculty",
-   "listed": 97,
+   "listed": 98,
    "kept": 0
   },
   {
@@ -712,7 +769,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://deepmind.google/careers/",
-   "listed": 31,
+   "listed": 27,
    "kept": 1
   },
   {
@@ -720,7 +777,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/harvey",
-   "listed": 335,
+   "listed": 342,
    "kept": 0
   },
   {
@@ -728,7 +785,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "listed": 37,
+   "listed": 38,
    "kept": 0
   },
   {
@@ -736,7 +793,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://mistral.ai/careers",
-   "listed": 295,
+   "listed": 293,
    "kept": 0
   },
   {
@@ -744,7 +801,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://openai.com/careers",
-   "listed": 903,
+   "listed": 902,
    "kept": 0
   },
   {
@@ -752,7 +809,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/perplexity",
-   "listed": 148,
+   "listed": 146,
    "kept": 0
   },
   {
@@ -768,7 +825,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/scaleai",
-   "listed": 163,
+   "listed": 165,
    "kept": 0
   },
   {
@@ -784,7 +841,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/synthesia",
-   "listed": 18,
+   "listed": 17,
    "kept": 0
   },
   {
@@ -800,7 +857,7 @@
    "group": "labs",
    "ok": true,
    "careers": "https://jobs.ashbyhq.com/wayve",
-   "listed": 142,
+   "listed": 141,
    "kept": 0
   },
   {
@@ -832,7 +889,7 @@
    "group": "thinktank",
    "ok": true,
    "careers": "https://job-boards.greenhouse.io/cais",
-   "listed": 19,
+   "listed": 20,
    "kept": 0
   },
   {
@@ -912,8 +969,8 @@
    "group": "thinktank",
    "ok": true,
    "careers": "https://www.longview.org/careers/",
-   "listed": 1,
-   "kept": 0
+   "listed": 2,
+   "kept": 1
   },
   {
    "name": "METR",
